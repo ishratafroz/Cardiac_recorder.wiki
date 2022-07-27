@@ -1,11 +1,11 @@
 # Team Members
 
-_**Umme Israt Afroz **_
-_**Roll: 1807043 **_
+_**Umme Israt Afroz**_
+_**Roll: 1807043**_
 _**[Github Link](https://github.com/ishratafroz)**_
 
-_**Md. Naimum Mukim **_
-_**Roll: 1807048 **_
+_**Md. Naimum Mukim**_
+_**Roll: 1807048**_
 _**[Github Link](https://github.com/mukiim)**_
 
 # About Project 
