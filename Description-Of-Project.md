@@ -2,7 +2,7 @@
 
 Suppose a person who needs to monitor their blood pressure and heart rate data. Make a simple, attractive, intuitive, Android mobile app to record this data.
 
-# Each measurement has the following fields:
+Each measurement has the following fields:
 
 * Systolic Pressure in mm Hg (non-negative integer)
 * Diastolic Pressure in mm Hg (non-negative integer)
