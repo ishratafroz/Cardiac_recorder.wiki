@@ -1,1 +1,1 @@
-https://www.youtube.com/watch?v=yL9D1jzR91M&feature=youtu.be
+[App video demonstration](https://www.youtube.com/watch?v=yL9D1jzR91M&feature=youtu.be)
